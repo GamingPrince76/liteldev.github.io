@@ -259,6 +259,7 @@ TelluriumDev/BanExplosion
 TerserahGw/Aurelis-Lyra
 Thakurlavish0/Java-tick-command
 Thakurlavish0/UraniumClient
+theaddonn/Distant-Horizons-Bedrock
 theaddonn/Do-A-Barrel-Roll-Bedrock
 Timiya-re/LL3_Mine2
 Trenvyx/ChristmasChests
