@@ -102,6 +102,7 @@ IceBlcokMC/PLand-LegacyRemoteCallApi
 Ieckseyr/HologramLib
 indpriyanshuraj/mcbe-native-dynamic-brightness
 jasmijasmi/VV-toggle
+Kashifro/ShulkerPrev
 killcerr/better-ban
 killcerr/MinecartSpeedPlus
 killcerr/rocksdb-storage
