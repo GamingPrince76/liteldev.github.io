@@ -1,4 +1,5 @@
 188zhuyaqi/MoreInfo
+188zhuyaqi/VibrantFix
 AFAlimru/BetterCommandsBE
 AFAlimru/ModMenuBE
 AFAlimru/Tessera
